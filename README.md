@@ -2,8 +2,8 @@
 
 Express-like routing. Laravel-like application structure. PAM-native execution.
 
-**[Official documentation](https://push-in.github.io/pam-docs/packages/http/) ·
-[PAM introduction](https://push-in.github.io/pam-docs/introduction/) ·
+**[Official documentation](https://pamphp.com/packages/http/) ·
+[PAM introduction](https://pamphp.com/introduction/) ·
 [Upgrade guide](UPGRADE.md) · [Changelog](CHANGELOG.md) ·
 [Architecture](docs/ARCHITECTURE.md) ·
 [Report an issue](https://github.com/push-in/pam-http/issues)**
@@ -11,7 +11,7 @@ Express-like routing. Laravel-like application structure. PAM-native execution.
 ## Start here
 
 PAM HTTP is a Composer package for the PAM runtime; it is not a standalone
-server. [Install PAM](https://push-in.github.io/pam-docs/getting-started/installation/)
+server. [Install PAM](https://pamphp.com/getting-started/installation/)
 first, open your application directory, and let PAM run Composer for you:
 
 ```bash
@@ -481,9 +481,9 @@ Route parameters are available through `$request->route()`. A path that exists f
 
 ## Documentation and support
 
-- [PAM introduction](https://push-in.github.io/pam-docs/introduction/)
-- [Package ecosystem](https://push-in.github.io/pam-docs/packages/overview/)
-- [Runtime compatibility](https://push-in.github.io/pam-docs/runtime/compatibility/)
+- [PAM introduction](https://pamphp.com/introduction/)
+- [Package ecosystem](https://pamphp.com/packages/overview/)
+- [Runtime compatibility](https://pamphp.com/runtime/compatibility/)
 - [Report an issue](https://github.com/push-in/pam-http/issues)
 
 Report security vulnerabilities through GitHub private vulnerability reporting or the PAM security policy, not a public issue.

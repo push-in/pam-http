@@ -14,9 +14,9 @@
         "router",
         "validation"
     ],
-    "homepage": "https://github.com/push-in/pam-http",
+    "homepage": "https://pamphp.com/packages/http/",
     "support": {
-        "docs": "https://push-in.github.io/pam-docs/packages/http/",
+        "docs": "https://pamphp.com/packages/http/",
         "issues": "https://github.com/push-in/pam-http/issues",
         "source": "https://github.com/push-in/pam-http"
     },
