@@ -2,6 +2,11 @@
 
 Express-like routing. Laravel-like application structure. PAM-native execution.
 
+> **Abandoned.** This package is no longer maintained: use
+> [Nimbus](https://pamphp.com/basics/routing/) (`pushinbr/nimbus` 0.8.7 or later). Its Problem
+> Details `type` URLs point at `pam.dev`, a domain the project does not own and anyone could
+> register; Nimbus 0.8.7 moved them to `pamphp.com`. Do not show them to users or follow them.
+
 **[Official documentation](https://pamphp.com/packages/http/) ·
 [PAM introduction](https://pamphp.com/introduction/) ·
 [Upgrade guide](UPGRADE.md) · [Changelog](CHANGELOG.md) ·
