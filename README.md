@@ -308,14 +308,17 @@ $app->middleware(new RateLimitMiddleware(
     requestsPerSecond: 20,
     burst: 40,
     store: $redisRateLimitStore,
-    keyResolver: static fn (Request $request): string =>
-        'token:' . $request->getHeader('authorization', 'anonymous'),
 ));
 ```
 
 The middleware emits limit/remaining/retry headers and a Problem Details `429`
-response. Applications behind proxies must supply a key resolver that trusts
-only their explicitly configured proxy boundary.
+response. Without a `keyResolver`, the key is `REMOTE_ADDR`. Applications
+behind proxies must supply a key resolver that trusts only their explicitly
+configured proxy boundary (`Pam\Api\Http\ClientIpResolver`).
+
+Key by an identity you have verified: a global middleware runs before
+authentication, so a raw header such as `Authorization` lets a client pick a
+fresh bucket per request (and would put the token in the store's key names).
 
 ## Signed bearer tokens
 
