@@ -3,6 +3,10 @@
 All notable PAM API changes are documented here. The package follows Semantic
 Versioning and the compatibility policy in [UPGRADE.md](UPGRADE.md).
 
+## Unreleased
+
+- Security (docs): the distributed rate limiting example no longer keys `RateLimitMiddleware` by the raw `Authorization` header, which let a client pick a fresh bucket per request; it uses the default `REMOTE_ADDR` key.
+
 ## 2.2.1 - 2026-11-19
 
 - pam-http is abandoned in favour of [Nimbus](https://github.com/push-in/nimbus) (`pushinbr/nimbus`). This release only marks the package as abandoned; 2.2.x receives security fixes only.
