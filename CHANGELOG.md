@@ -3,7 +3,7 @@
 All notable PAM API changes are documented here. The package follows Semantic
 Versioning and the compatibility policy in [UPGRADE.md](UPGRADE.md).
 
-## Unreleased
+## 2.2.2 - 2026-12-30
 
 - Security (docs): the distributed rate limiting example no longer keys `RateLimitMiddleware` by the raw `Authorization` header, which let a client pick a fresh bucket per request; it uses the default `REMOTE_ADDR` key.
 
