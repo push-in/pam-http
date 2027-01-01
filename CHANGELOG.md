@@ -3,6 +3,10 @@
 All notable PAM API changes are documented here. The package follows Semantic
 Versioning and the compatibility policy in [UPGRADE.md](UPGRADE.md).
 
+## Unreleased
+
+- Security (development only): the lock file moves `nette/php-generator` from 4.2.4 to 4.2.7 (GHSA-gf66-crvh-w4mc, GHSA-mp5c-9gfw-hcpj) and `nette/utils` from 4.1.6 to 4.1.7 (GHSA-hccp-p4jh-xqp3). Both come in through `spiral/reactor` in `require-dev`; nothing changes for projects that install `pushinbr/pam-http`.
+
 ## 2.2.2 - 2026-12-30
 
 - Security (docs): the distributed rate limiting example no longer keys `RateLimitMiddleware` by the raw `Authorization` header, which let a client pick a fresh bucket per request; it uses the default `REMOTE_ADDR` key.
